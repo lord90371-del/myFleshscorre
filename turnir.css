@@ -1,0 +1,542 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 15, 30, 0.72), rgba(0, 15, 30, 0.78)), url("image\ copy\ 11.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #001e28;
+}
+
+/* sec1: Шапка */
+.sec1 {
+    background-color: #001e28;
+    color: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.d1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.d1 span {
+    color: #ff0046;
+}
+
+.d2 {
+    display: flex;
+    gap: 25px;
+}
+
+.d2 a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.d3 {
+    color: #ff0046;
+}
+
+.d4 button {
+    background-color: #ff0046;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sec2 {
+    background-color: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    
+}
+
+.d5 {
+    padding: 10px 22px;
+    background-color: #f0f2f5;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.d6 {
+    background-color: #ff0046;
+    color: #ffffff;
+}
+.sec3 {
+    width: 80%;
+    margin: 30px auto;
+    background-color: #001e28;
+    color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    max-width: 1480px;
+    margin: auto;
+}
+
+.d7 {
+    color: #ff0046;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.d8 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.d9 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.d10 {
+    width: 90px;
+    height: 90px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding: 10px;
+    object-fit: contain;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.d11 span {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.d11 p {
+    color: #aaaaaa;
+    margin-top: 5px;
+}
+
+.d13 {
+    background-color: #ff0046;
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.sec4 {
+    width: 80%;
+    margin: 30px auto;
+    max-width: 1480px;
+    margin: auto;
+}
+
+.sec4 h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: #aaaaaa;
+}
+
+.d14 {
+    background-color: #ffffff;
+    padding: 18px 25px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #ff0046;
+}
+
+.d15 {
+    color: #ff0046;
+    font-weight: bold;
+    width: 100px;
+}
+
+.d16 {
+    font-size: 18px;
+    font-weight: bold;
+    width: 300px;
+}
+
+.d17 {
+    font-size: 22px;
+    font-weight: bold;
+    background-color: #f0f2f5;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+
+.d18 {
+    color: #666666;
+    font-size: 14px;
+    width: 120px;
+    text-align: right;
+}
+
+.sec5 {
+    width: 100%;
+    margin-top: 60px;
+    max-width: 1480px;
+    margin: auto;
+}
+
+.sec5 h2 {
+    width: 80%;
+    margin: 0 auto 15px auto;
+    font-size: 22px;
+    color: #aaaaaa;
+}
+
+.d19 {
+    width: 80%;
+    margin: 0 auto 12px auto;
+    background-color: #ffffff;
+    padding: 16px 25px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.d20 {
+    font-weight: bold;
+    color: #555555;
+    width: 100px;
+}
+
+.d21 {
+    font-size: 17px;
+    font-weight: bold;
+    width: 300px;
+}
+
+.d22 {
+    color: #666666;
+    font-size: 14px;
+    width: 120px;
+    text-align: right;
+}
+
+.d23 {
+    background-color: #001e28;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* Страница 2: Турниры */
+.t-sec3 {
+    text-align: left;
+}
+
+.t-d1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    background-color: #0b2d3a;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.t-d2 {
+    background-color: #143d4d;
+    font-weight: bold;
+    color: #cccccc;
+}
+
+.t-d6 {
+    border-left: 4px solid #00c853;
+}
+
+.t-d3 {
+    width: 40px;
+    font-weight: bold;
+}
+
+.t-d4 {
+    flex: 1;
+    font-weight: bold;
+}
+
+.t-team {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.t-logo {
+    width: 34px;
+    height: 34px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding: 3px;
+    object-fit: contain;
+}
+
+.t-d5 {
+    width: 60px;
+    text-align: center;
+}
+
+.t-d7 {
+    display: flex;
+    gap: 15px;
+}
+
+.t-wrap {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.t-d8 {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.t-photo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    margin-bottom: 10px;
+    border: 3px solid #001e28;
+}
+
+.t-d9 {
+    width: 28px;
+    height: 28px;
+    background-color: #001e28;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin: 0 auto 10px auto;
+    font-size: 14px;
+}
+
+.t-d10 {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.t-d11 {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.t-d12 {
+    color: #ff0046;
+    font-weight: bold;
+    font-size: 16px;
+}
+.sec3 {
+    width: 80%;
+    margin: 30px auto;
+    background-image: linear-gradient(rgba(0, 15, 30, 0.72), rgba(0, 15, 30, 0.78)), url("image\ copy\ 11.png");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+/* Прижимаем футер к низу страницы */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.sec5 {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.d23 {
+    margin-top: auto;
+}
+
+/* Адаптация ТОЛЬКО под телефон (до 768px) */
+@media (max-width: 768px) {
+
+    .sec1 {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 14px;
+        text-align: center;
+    }
+
+    .d1 {
+        font-size: 21px;
+    }
+
+    .d2 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 12px;
+    }
+
+    .d2 a {
+        font-size: 13px;
+    }
+
+    .d4 button {
+        padding: 7px 14px;
+        font-size: 13px;
+    }
+
+    .sec2 {
+        flex-wrap: wrap;
+        padding: 10px 10px;
+        gap: 6px;
+    }
+
+    .d5 {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .sec3,
+    .sec4,
+    .sec5 h2,
+    .t-wrap {
+        width: 94%;
+    }
+
+    .sec3 {
+        margin: 16px auto;
+        padding: 16px 12px;
+    }
+
+    .sec4 {
+        margin: 16px auto;
+    }
+
+    .sec4 h2,
+    .sec5 h2 {
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+
+    /* Таблица команд компактнее */
+    .t-d1 {
+        padding: 8px 10px;
+        font-size: 12px;
+        margin-bottom: 7px;
+    }
+
+    .t-d3 {
+        width: 24px;
+    }
+
+    .t-d5 {
+        width: 28px;
+    }
+
+    .t-logo {
+        width: 24px;
+        height: 24px;
+    }
+
+    /* Бомбардиры и ассистенты в столбик ТОЛЬКО на телефоне */
+    .t-d7 {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .t-d8 {
+        width: 100%;
+        flex: none;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 10px;
+        text-align: left;
+        padding: 10px 12px;
+    }
+
+    .t-photo {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 0;
+        flex-shrink: 0;
+    }
+
+    .t-d9 {
+        width: 24px;
+        height: 24px;
+        font-size: 12px;
+        margin: 0;
+        flex-shrink: 0;
+    }
+
+    .t-d10 {
+        font-size: 14px;
+        margin-bottom: 0;
+        flex: 1 1 auto;
+    }
+
+    .t-d11 {
+        font-size: 12px;
+        margin-bottom: 0;
+        width: 100%;
+        padding-left: 62px;
+        margin-top: -14px;
+    }
+
+    .t-d12 {
+        font-size: 13px;
+        margin-left: auto;
+        white-space: nowrap;
+    }
+
+    .d23 {
+        padding: 16px 12px;
+        font-size: 12px;
+        margin-top: 24px;
+    }
+}

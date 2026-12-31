@@ -1,0 +1,512 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 15, 30, 0.78), rgba(0, 15, 30, 0.86)), url("image\ copy\ 13.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #001e28;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* sec1: Шапка */
+.sec1 {
+    background-color: #001e28;
+    color: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.d1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.d1 span {
+    color: #ff0046;
+}
+
+.d2 {
+    display: flex;
+    gap: 25px;
+}
+
+.d2 a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.d3 {
+    color: #ff0046;
+}
+
+.d4 button {
+    background-color: #ff0046;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* sec2: Выбор лиг */
+.sec2 {
+    background-color: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.d5 {
+    padding: 10px 22px;
+    background-color: #f0f2f5;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.d6 {
+    background-color: #ff0046;
+    color: #ffffff;
+}
+
+/* sec3: Таблица Ла Лиги (20 клубов) */
+.sec3 {
+    width: 80%;
+    margin: 30px auto;
+    background-color: rgba(0, 30, 40, 0.88);
+    color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+}
+
+.t-sec3 {
+    text-align: left;
+}
+
+.d7 {
+    color: #ff0046;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.t-d1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    background-color: #0b2d3a;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.t-d2 {
+    background-color: #143d4d;
+    font-weight: bold;
+    color: #cccccc;
+}
+
+.t-d6 {
+    border-left: 4px solid #00c853;
+}
+
+.t-d3 {
+    width: 40px;
+    font-weight: bold;
+}
+
+.t-d4 {
+    flex: 1;
+    font-weight: bold;
+}
+
+.t-d5 {
+    width: 60px;
+    text-align: center;
+}
+
+/* sec4: Список бомбардиров */
+.sec4 {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.sec4 h2,
+.sec5 h2 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.top-list {
+    background-color: rgba(0, 30, 40, 0.9);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+}
+
+.top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    color: #001e28;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-left: 4px solid #ff0046;
+    font-weight: bold;
+}
+
+.top-row:last-child {
+    margin-bottom: 0;
+}
+
+.top-head {
+    background-color: #143d4d;
+    color: #ffffff;
+    border-left-color: #00c853;
+    font-size: 14px;
+}
+
+.top-pos {
+    width: 40px;
+}
+
+.top-player {
+    flex: 1;
+    font-size: 16px;
+}
+
+.top-club {
+    width: 180px;
+    color: #555555;
+    font-size: 14px;
+}
+
+.top-head .top-club {
+    color: #ffffff;
+}
+
+.top-stat {
+    width: 70px;
+    text-align: right;
+    color: #ff0046;
+    font-size: 17px;
+}
+
+.top-head .top-stat {
+    color: #ffffff;
+}
+
+/* sec5: Ближайшие игры + подвал */
+.sec5 {
+    width: 100%;
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.sec5 h2 {
+    width: 80%;
+    margin: 0 auto 15px auto;
+}
+
+.fixtures-box {
+    width: 80%;
+    margin: 0 auto 28px auto;
+    background-color: rgba(0, 30, 40, 0.9);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+}
+
+.fixture-day {
+    background-color: #ff0046;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    padding: 7px 14px;
+    border-radius: 6px;
+    margin: 14px 0 10px 0;
+}
+
+.fixture-day:first-child {
+    margin-top: 0;
+}
+
+.fixture-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    color: #001e28;
+    padding: 13px 18px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.fixture-team-l,
+.fixture-team-r {
+    flex: 1;
+    font-size: 15px;
+}
+
+.fixture-team-r {
+    text-align: right;
+}
+
+.fixture-time {
+    background-color: #001e28;
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin: 0 14px;
+    white-space: nowrap;
+}
+
+.d23 {
+    background-color: #001e28;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 25px;
+    margin-top: auto;
+    font-size: 14px;
+}
+.sec5 {
+    width: 100%;
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.sec5 h2 {
+    width: 80%;
+    margin: 0 auto 15px auto;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.sec5-banner {
+    width: 80%;
+    margin: 0 auto 28px auto;
+    background-color: rgba(0, 30, 40, 0.92);
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+    border-left: 5px solid #ff0046;
+}
+
+.sec5-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.sec5-banner-text {
+    margin-top: 14px;
+    color: #ffffff;
+}
+
+.sec5-banner-text h3 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.sec5-banner-text p {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+.d23 {
+    background-color: #001e28;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 25px;
+    margin-top: auto;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .sec5 h2,
+    .sec5-banner {
+        width: 94%;
+    }
+
+    .sec5-banner-text h3 {
+        font-size: 17px;
+    }
+}
+/* Адаптация под телефон */
+@media (max-width: 768px) {
+    .sec1 {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 14px;
+        text-align: center;
+    }
+
+    .d1 {
+        font-size: 21px;
+    }
+
+    .d2 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 12px;
+    }
+
+    .d2 a {
+        font-size: 13px;
+    }
+
+    .sec2 {
+        flex-wrap: wrap;
+        padding: 10px;
+        gap: 6px;
+    }
+
+    .d5 {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .sec3,
+    .sec4,
+    .sec5 h2,
+    .fixtures-box {
+        width: 94%;
+    }
+
+    .sec3 {
+        padding: 16px 12px;
+        margin: 16px auto;
+    }
+
+    .sec4 {
+        margin: 16px auto;
+    }
+
+    .t-d1 {
+        padding: 8px 10px;
+        font-size: 13px;
+        margin-bottom: 6px;
+    }
+
+    .t-d3 {
+        width: 28px;
+    }
+
+    .t-d5 {
+        width: 34px;
+    }
+
+    .top-row {
+        flex-wrap: wrap;
+        gap: 6px 10px;
+        padding: 12px;
+    }
+
+    .top-pos {
+        width: 24px;
+    }
+
+    .top-club {
+        width: auto;
+        font-size: 12px;
+    }
+
+    .top-stat {
+        width: auto;
+        margin-left: auto;
+    }
+
+    .fixture-row {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .fixture-team-l,
+    .fixture-team-r {
+        text-align: center;
+    }
+
+    .fixture-time {
+        margin: 0;
+    }
+
+    .d23 {
+        padding: 16px 12px;
+        font-size: 12px;
+        margin-top: 24px;
+    }
+}
+.sec5-banner {
+    width: 80%;
+    margin: 0 auto 28px auto;
+    background-color: rgba(0, 30, 40, 0.92);
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+    border-left: 5px solid #ff0046;
+}
+
+.sec5-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.sec5-banner-text {
+    margin-top: 14px;
+    color: #ffffff;
+}
+
+.sec5-banner-text h3 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.sec5-banner-text p {
+    font-size: 14px;
+    color: #cccccc;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .sec5-banner {
+        width: 94%;
+    }
+
+    .sec5-banner-text h3 {
+        font-size: 17px;
+    }
+}

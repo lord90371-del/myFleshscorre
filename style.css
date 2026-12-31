@@ -1,0 +1,485 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #001e28;
+}
+
+/* sec1: Шапка */
+.sec1 {
+    background-color: #001e28;
+    color: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.d1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.d1 span {
+    color: #ff0046;
+}
+
+.d2 {
+    display: flex;
+    gap: 25px;
+}
+
+.d2 a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.d3 {
+    color: #ff0046;
+}
+
+.d4 button {
+    background-color: #ff0046;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* sec2: Виды спорта */
+.sec2 {
+    background-color: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.d5 {
+    padding: 10px 22px;
+    background-color: #f0f2f5;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.d6 {
+    background-color: #ff0046;
+    color: #ffffff;
+}
+
+/* sec3: Матч дня */
+.sec3 {
+    width: 80%;
+    margin: 30px auto;
+    background-color: #001e28;
+    color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.d7 {
+    color: #ff0046;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.d8 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.d9 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.d10 {
+    width: 90px;
+    height: 90px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding: 10px;
+    object-fit: contain;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.d11 span {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.d11 p {
+    color: #aaaaaa;
+    margin-top: 5px;
+}
+
+.d13 {
+    background-color: #ff0046;
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* sec4: Матчи LIVE */
+.sec4 {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.sec4 h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.d14 {
+    background-color: #ffffff;
+    padding: 18px 25px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #ff0046;
+}
+
+.d15 {
+    color: #ff0046;
+    font-weight: bold;
+    width: 100px;
+}
+
+.d16 {
+    font-size: 18px;
+    font-weight: bold;
+    width: 300px;
+}
+
+.d17 {
+    font-size: 22px;
+    font-weight: bold;
+    background-color: #f0f2f5;
+    padding: 6px 16px;
+    border-radius: 6px;
+}
+
+.d18 {
+    color: #666666;
+    font-size: 14px;
+    width: 120px;
+    text-align: right;
+}
+
+/* sec5: Расписание и подвал */
+.sec5 {
+    width: 100%;
+    margin-top: 30px;
+}
+
+.sec5 h2 {
+    width: 80%;
+    margin: 0 auto 15px auto;
+    font-size: 22px;
+}
+
+.d19 {
+    width: 80%;
+    margin: 0 auto 12px auto;
+    background-color: #ffffff;
+    padding: 16px 25px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.d20 {
+    font-weight: bold;
+    color: #555555;
+    width: 100px;
+}
+
+.d21 {
+    font-size: 17px;
+    font-weight: bold;
+    width: 300px;
+}
+
+.d22 {
+    color: #666666;
+    font-size: 14px;
+    width: 120px;
+    text-align: right;
+}
+.finished-sec {
+    width: 80%;
+    margin: 24px auto;
+}
+
+.finished-sec h2 {
+    color: black;
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.finished-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    color: #001e28;
+    padding: 15px 22px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #00c853;
+    font-weight: bold;
+}
+
+.finished-status {
+    width: 55px;
+    color: #666666;
+    font-size: 13px;
+}
+
+.finished-teams {
+    flex: 1;
+    font-size: 17px;
+}
+
+.finished-score {
+    background-color: #001e28;
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 16px;
+    margin: 0 16px;
+}
+
+.finished-league {
+    width: 110px;
+    text-align: right;
+    color: #666666;
+    font-size: 14px;
+}
+.d23 {
+    background-color: #001e28;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+@media (max-width: 550px) {
+    .sec1 {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 14px;
+        text-align: center;
+    }
+
+    .d1 {
+        font-size: 22px;
+    }
+
+    .d2 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 12px;
+    }
+
+    .d2 a {
+        font-size: 13px;
+    }
+
+    .sec2 {
+        flex-wrap: wrap;
+        padding: 10px;
+        gap: 6px;
+    }
+
+    .d5 {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .sec3 {
+        width: 94%;
+        padding: 18px 12px;
+        margin: 16px auto;
+    }
+
+    .d8 {
+        gap: 10px;
+    }
+
+    .d10 {
+        width: 54px;
+        height: 54px;
+    }
+
+    .d11 span {
+        font-size: 20px;
+    }
+
+    .sec4 {
+        width: 94%;
+        margin: 16px auto;
+    }
+
+    .d14 {
+        flex-wrap: wrap;
+        gap: 6px 10px;
+        padding: 12px 14px;
+    }
+
+    .d15 {
+        width: auto;
+        font-size: 12px;
+    }
+
+    .d16 {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .d17 {
+        width: auto;
+        font-size: 15px;
+    }
+
+    .d18 {
+        width: auto;
+        margin-left: auto;
+        text-align: right;
+    }
+
+    .sec5 h2 {
+        width: 94%;
+        font-size: 19px;
+    }
+
+    .d19 {
+        width: 94%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 12px 14px;
+    }
+
+    .d20,
+    .d21,
+    .d22 {
+        width: auto;
+        text-align: left;
+    }
+
+    .finished-sec {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .finished-sec h2 {
+        font-size: 19px;
+    }
+
+    .finished-row {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 12px 14px;
+    }
+
+    .finished-status {
+        width: auto;
+    }
+
+    .finished-teams {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .finished-score {
+        margin: 0;
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+
+    .finished-league {
+        width: auto;
+        margin-left: auto;
+        font-size: 13px;
+    }
+
+    .d23 {
+        padding: 16px 12px;
+        margin-top: 24px;
+        font-size: 12px;
+    }
+}
+@media (max-width: 550px) {
+    .finished-sec {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .finished-sec h2 {
+        font-size: 19px;
+    }
+
+    .finished-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 14px 16px;
+        border-left: 4px solid #00c853;
+    }
+
+    .finished-status {
+        width: auto;
+        font-size: 12px;
+    }
+
+    .finished-teams {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .finished-score {
+        margin: 2px 0;
+        font-size: 14px;
+        padding: 5px 12px;
+    }
+
+    .finished-league {
+        width: auto;
+        margin-left: 0;
+        text-align: left;
+        font-size: 13px;
+    }
+}
