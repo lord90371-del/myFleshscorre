@@ -153,6 +153,7 @@ body {
     margin: 30px auto;
     max-width: 1480px;
     margin: auto;
+    margin-top: 100px;
 }
 
 .sec4 h2 {
@@ -538,5 +539,128 @@ body {
         padding: 16px 12px;
         font-size: 12px;
         margin-top: 24px;
+    }
+}
+.sec5,
+.sec6,
+.sec7 {
+    width: 80%;
+    margin: 26px auto 0 auto;
+    background-color: transparent;
+}
+
+.g1 {
+    text-align: center;
+    color: #ff0046;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.g2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.g3 {
+    display: flex;
+    align-items: center;
+    background-color: #0b2d3a;
+    color: #9ec5d1;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.g3 span:nth-child(1) {
+    width: 40px;
+}
+
+.g3 span:nth-child(2) {
+    flex: 1;
+    text-align: center;
+}
+
+.g3 span:nth-child(3),
+.g3 span:nth-child(4),
+.g3 span:nth-child(5) {
+    width: 55px;
+    text-align: center;
+}
+
+.g4 {
+    display: flex;
+    align-items: center;
+    background-color: #07222c;
+    color: #ffffff;
+    padding: 14px 18px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.g-top {
+    border-left: 4px solid #00c853;
+}
+
+.g5 {
+    width: 40px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.g4 img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+    margin-right: 14px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding: 3px;
+}
+
+.g6 {
+    flex: 1;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.g4 strong {
+    width: 55px;
+    text-align: center;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .sec5,
+    .sec6,
+    .sec7 {
+        width: 94%;
+    }
+}
+
+@media (max-width: 550px) {
+    .g3,
+    .g4 {
+        padding: 10px 12px;
+    }
+
+    .g3 span:nth-child(1),
+    .g5 {
+        width: 26px;
+    }
+
+    .g3 span:nth-child(3),
+    .g3 span:nth-child(4),
+    .g3 span:nth-child(5),
+    .g4 strong {
+        width: 34px;
+        font-size: 13px;
+    }
+
+    .g6 {
+        font-size: 14px;
     }
 }
