@@ -16,8 +16,6 @@ body {
     display: flex;
     flex-direction: column;
 }
-
-/* sec1: Шапка */
 .sec1 {
     background-color: #001e28;
     color: #ffffff;
@@ -85,8 +83,6 @@ body {
     background-color: #ff0046;
     color: #ffffff;
 }
-
-/* sec3: Таблица Ла Лиги (20 клубов) */
 .sec3 {
     width: 80%;
     margin: 30px auto;
@@ -217,8 +213,6 @@ body {
 .top-head .top-stat {
     color: #ffffff;
 }
-
-/* sec5: Ближайшие игры + подвал */
 .sec5 {
     width: 100%;
     margin-top: auto;

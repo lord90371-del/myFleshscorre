@@ -483,3 +483,119 @@ body {
         font-size: 13px;
     }
 }
+.sec9,
+.sec10,
+.sec11 {
+    width: 80%;
+    margin: 25px auto 0 auto;
+    background-color: transparent;
+    color: #001e28;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.sec9 .d1,
+.sec10 .d1,
+.sec11 .d1 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #001e28;
+    margin-bottom: 12px;
+}
+
+.sec9 .d2,
+.sec11 .d8 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    background-color: transparent;
+}
+
+.sec9 .d3,
+.sec11 .d9 {
+    flex: 1 1 200px;
+    background-color: #ffffff;
+    color: #001e28;
+    padding: 16px 18px;
+    border-radius: 10px;
+    border-left: 4px solid #ff0046;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.sec9 .d4,
+.sec11 .d4 {
+    font-size: 15px;
+    font-weight: bold;
+    color: #001e28;
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+    margin-bottom: 6px;
+}
+
+.sec9 .d5,
+.sec11 .d5 {
+    font-size: 13px;
+    color: #555555;
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+    line-height: 1.45;
+}
+
+.sec10 .d6 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: transparent;
+    padding: 0;
+}
+
+.sec10 .d7 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    color: #001e28;
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    border-left: 4px solid #ff0046;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.sec10 .d7 strong {
+    background-color: #001e28;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .sec9,
+    .sec10,
+    .sec11 {
+        width: 94%;
+    }
+}
+
+@media (max-width: 550px) {
+    .sec9 .d2,
+    .sec11 .d8 {
+        flex-direction: column;
+    }
+
+    .sec9 .d3,
+    .sec11 .d9 {
+        flex: none;
+        width: 100%;
+    }
+
+    .sec10 .d7 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+}
